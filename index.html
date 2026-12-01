@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIEF-RDC · Développement Intégral de l'Enfant et de la Femme</title>
+    <meta name="description" content="DIEF-RDC, association féminine non gouvernementale congolaise, œuvre pour la protection des enfants et des femmes en RD Congo.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Images/logo blanc.png" type="image/png">
+    <link rel="shortcut icon" href="Images/logo blanc.png" type="image/x-icon">
+</head>
+<body>
+
+
+    <!-- ========================= EN-TÊTE ========================= -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Accueil DIEF">
+                    <img src="Images/logo blanc.png" alt="Logo DIEF-RDC : Développement Intégral de l'Enfant et de la Femme">
+                </a>
+            </div>
+
+            <div class="burger" id="burger-menu" role="button" tabindex="0" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav aria-label="Navigation principale">
+                <ul id="nav-links">
+                    <li><a href="index.html" aria-current="page">Accueil</a></li>
+                    <li><a href="apropos.html">À Propos</a></li>
+                    <li><a href="action.html">Nos Actions</a></li>
+                    <li><a href="don.html">Faire un Don</a></li>
+                    <li><a href="benevolat.html">Bénévolat</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="actualites.html">Actualités</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="scroll-line" aria-hidden="true"></div>
+
+    <main id="contenu">
+
+        <!-- ========================= HERO / CARROUSEL ========================= -->
+        <section class="hero" aria-label="À la une">
+            <div class="carousel">
+                <div class="carousel-item active">
+                    <img src="Images/1.JPG" alt="Enfants et femmes souriants">
+                    <div class="hero-text">
+                        <h1>Ensemble, nous pouvons leur offrir une chance d'espérer</h1>
+                        <p>DIEF œuvre pour un développement intégral et durable en RDC.</p>
+                        <a href="apropos.html" class="btn">En savoir plus</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="Images/2.JPG" alt="Membres de la communauté en action">
+                    <div class="hero-text">
+                        <h1>Sensibilisation et prévention contre les violences basées sur le genre</h1>
+                        <p>Soutenir le développement des communautés par des actions concrètes.</p>
+                        <a href="action.html" class="btn">Nos actions</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="prev" aria-label="Diapositive précédente">&lsaquo;</button>
+                <button class="next" aria-label="Diapositive suivante">&rsaquo;</button>
+            </div>
+        </section>
+
+        <!-- ========================= MISSION ========================= -->
+        <section class="mission-statement container section-animate">
+            <h2>Développement Intégral de l'Enfant et de la Femme</h2>
+            <p>
+                DIEF-RDC est une association féminine non gouvernementale de droit congolais, indépendante et apolitique. Elle a pour but de combattre en RD Congo les inégalités, les exclusions, la torture et les autres peines ou traitements cruels, inhumains ou dégradants infligés aux enfants et aux femmes.
+            </p>
+            <p>
+                Notre vision : voir la communauté devenir la principale actrice de son propre développement, grâce à des actions concrètes face aux conflits, déplacements, catastrophes naturelles et épidémies qui exposent enfants et femmes à de graves violations de leurs droits.
+            </p>
+            <a href="apropos.html" class="btn">Découvrir notre histoire</a>
+        </section>
+
+        <!-- ========================= APPELS À L'ACTION ========================= -->
+        <section class="cta-section">
+            <div class="container">
+                <h3>Agissez avec nous</h3>
+                <p>Votre soutien fait une réelle différence dans la vie des enfants et des femmes en RDC. Vous pouvez aussi donner de votre temps.</p>
+                <div class="cta-buttons">
+                    <a href="don.html" class="btn primary-btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.2l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.7z"/></svg>
+                        Faire un don
+                    </a>
+                    <a href="benevolat.html" class="btn">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                        Devenir bénévole
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================= VIDÉO ========================= -->
+        <section class="content-section container section-animate">
+            <h2>En images : nos campagnes sur le terrain</h2>
+            <figure class="video-container">
+                <video controls playsinline webkit-playsinline width="1024" height="576" preload="metadata">
+                    <source src="videos/kavum.mp4" type="video/mp4">
+                    Votre navigateur ne prend pas en charge la lecture vidéo.
+                </video>
+                <figcaption class="legende-video">
+                    Campagne de distribution de kits scolaires aux enfants orphelins dans la zone de santé de Miti-Murhesa, aire de santé de Kavumu.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- ========================= GALERIE ========================= -->
+        <section class="content-section container">
+            <h2>Notre engagement au quotidien</h2>
+            <div class="gallery">
+                <figure class="gallery-item">
+                    <img src="Images/5.JPG" alt="Enfants accompagnés par DIEF" class="enlargeable" loading="lazy">
+                    <p>Offrir aux enfants la chance d'apprendre, de rêver et de devenir acteurs du changement dans leurs communautés.</p>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="Images/7.JPG" alt="Enfants accompagnés par DIEF" class="enlargeable" loading="lazy">
+                    <p>Offrir aux enfants la chance d'apprendre, de rêver et de devenir acteurs du changement dans leurs communautés.</p>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="Images/UGQP7891.JPG" alt="Activité économique portée par des femmes" class="enlargeable" loading="lazy">
+                    <p>Des opportunités économiques au cœur de cette scène : un symbole du potentiel de transformation et de l'indépendance financière que DIEF s'efforce de créer.</p>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="Images/DWBC2207.JPG" alt="Sensibilisation communautaire aux mesures de protection" class="enlargeable" loading="lazy">
+                    <p>Sensibilisation dans les communautés pour la pratique des mesures de protection.</p>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="Images/UISH1170.JPG" alt="Célébration de la Journée internationale de l'enfant africain" class="enlargeable" loading="lazy">
+                    <p>Journée internationale de l'enfant africain, tenue le 16 juin 2025 avec le bureau genre et les partenaires de protection de l'enfance, dans la ville d'Uvira.</p>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="Images/KEXF3185.JPG" alt="Séance de sensibilisation en milieu scolaire" class="enlargeable" loading="lazy">
+                    <p>Séance de sensibilisation menée au complexe scolaire Saint Moïse, commune de Mulongwe, quartier Kakombe, aire de santé 8e CEPAC Kasenga.</p>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="Images/4.JPG" alt="Activité de DIEF-RDC" class="enlargeable" loading="lazy">
+                </figure>
+            </div>
+        </section>
+
+        <!-- ========================= SENSIBILISATION EN MILIEU SCOLAIRE ========================= -->
+        <section class="content-section container">
+            <div class="future-plans">
+                <h2>Éducation aux risques des mines</h2>
+                <p>
+                    Début des activités de sensibilisation en milieu scolaire sur les risques liés aux engins explosifs, sous le thème
+                    <strong>« Éducation aux risques des mines : sauver des vies par l'information »</strong>.
+                </p>
+            </div>
+            <div class="gallery">
+                <figure class="gallery-item">
+                    <img src="Images/TAGA7884.JPG" alt="Élèves lors d'une séance de sensibilisation aux risques des mines" class="enlargeable" loading="lazy">
+                </figure>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================= PIED DE PAGE ========================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>À propos de DIEF</h3>
+                    <p>Développement Intégral de l'Enfant et de la Femme (DIEF-RDC) est une association dédiée à la promotion et à la protection des droits humains en RD Congo.</p>
+                </div>
+
+                <div class="footer-section links">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="apropos.html">À Propos</a></li>
+                        <li><a href="action.html">Nos Actions</a></li>
+                        <li><a href="don.html">Faire un Don</a></li>
+                        <li><a href="benevolat.html">Bénévolat</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="mention.html">Mentions légales</a></li>
+                        <li><a href="politique.html">Politique de confidentialité</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section contact-info">
+                    <h3>Contactez-nous</h3>
+                    <p>Email : <a href="mailto:info@dief-rdc.org">info@dief-rdc.org</a></p>
+                    <p>Téléphone : <a href="tel:+243974655799">+243 974 655 799</a>, <a href="tel:+243820078900">820 078 900</a></p>
+                    <p>Adresse : Bukavu, Nguba, Nyalukemba, Av. de la Montagne, RDC</p>
+
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1CFbZVwZkz/?mibextid=wwXlfr" aria-label="Facebook DIEF" target="_blank" rel="noopener">
+        <img src="Images/facebook.svg" alt="" width="22" height="22">
+    </a>
+    <a href="https://www.instagram.com/diefrdc?igsh=dTE1ZXZ2aHI6dXp2&ut_source=ar" aria-label="Instagram DIEF" target="_blank" rel="noopener">
+        <img src="Images/Instagram.svg" alt="" width="22" height="22">
+    </a>
+    <a href="https://x.com/DiefRDC" aria-label="X DIEF" target="_blank" rel="noopener">
+        <img src="Images/icons8-x.svg" alt="" width="22" height="22">
+    </a>
+    <a href="https://www.linkedin.com/in/d%C3%A9veloppement-int%C3%A9grale-de-l%E2%80%99enfant-et-de-la-femme-dief-rdc-80a863451" aria-label="LinkedIn DIEF" target="_blank" rel="noopener">
+        <img src="Images/linkedin.svg" alt="" width="22" height="22">
+    </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 DIEF-RDC. Tous droits réservés. Développé par Jaka Dev.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox : une seule instance, utilisée par dief.js -->
+    <div id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Image agrandie">
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <script src="dief.js" defer></script>
+</body>
+</html>

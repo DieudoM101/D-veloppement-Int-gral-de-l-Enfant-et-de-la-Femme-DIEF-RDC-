@@ -1,0 +1,19 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../DIEF RDC 2027/icons"
+		},
+		{
+			"path": "../DIEF RDC 2027/Images"
+		},
+		{
+			"path": "../DIEF RDC 2027/videos"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "DIEF VERSION 2"
+	}
+}

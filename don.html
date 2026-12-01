@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faire un don · DIEF-RDC</title>
+    <meta name="description" content="Soutenez DIEF-RDC par un don pour protéger les enfants et autonomiser les femmes en RD Congo. Dons ponctuels, simples et sécurisés.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Didact+Gothic&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Images/logo blanc.png" type="image/png">
+    <link rel="shortcut icon" href="Images/logo blanc.png" type="image/x-icon">"
+</head>
+<body class="page-don">
+
+    <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+    <!-- ========================= EN-TÊTE ========================= -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html" aria-label="Accueil DIEF">
+                    <img src="Images/logo blanc.png" alt="Logo DIEF-RDC : Développement Intégral de l'Enfant et de la Femme">
+                </a>
+            </div>
+
+            <div class="burger" id="burger-menu" role="button" tabindex="0" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav aria-label="Navigation principale">
+                <ul id="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="apropos.html">À Propos</a></li>
+                    <li><a href="action.html">Nos Actions</a></li>
+                    <li><a href="don.html" aria-current="page">Faire un Don</a></li>
+                    <li><a href="benevolat.html">Bénévolat</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="actualites.html">Actualités</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="scroll-line" aria-hidden="true"></div>
+
+    <main id="contenu">
+
+        <!-- ========================= HERO ========================= -->
+        <section class="page-hero">
+            <div class="container">
+                <h1>Faire un don</h1>
+                <p>Votre don sauve des vies. Chaque contribution, grande ou petite, compte.</p>
+                <a href="#donationForm" class="btn hero-btn">Je donne</a>
+            </div>
+        </section>
+
+        <!-- ========================= IMPACT ========================= -->
+        <section class="content-section container section-animate">
+            <h2>Votre générosité fait la différence</h2>
+            <p>
+                Grâce à votre soutien, DIEF poursuit sa mission de protection, d'accompagnement et d'autonomisation des femmes et des enfants en RD Congo. Concrètement, votre don permet de :
+            </p>
+
+            <div class="program-list">
+                <div class="program-item">
+                    <h3>Protéger les enfants</h3>
+                    <p>Offrir une meilleure éducation et une protection aux enfants, y compris les orphelins.</p>
+                </div>
+                <div class="program-item">
+                    <h3>Soutenir les femmes</h3>
+                    <p>Accompagner les femmes dans leurs activités économiques et leur autonomisation.</p>
+                </div>
+                <div class="program-item">
+                    <h3>Accéder à l'eau</h3>
+                    <p>Améliorer l'accès à l'eau, à l'hygiène et à l'assainissement dans les communautés.</p>
+                </div>
+                <div class="program-item">
+                    <h3>Lutter contre la malnutrition</h3>
+                    <p>Agir pour les enfants et les femmes enceintes ou allaitantes les plus vulnérables.</p>
+                </div>
+                <div class="program-item">
+                    <h3>Répondre aux urgences</h3>
+                    <p>Intervenir lors de catastrophes naturelles et de conflits pour protéger les populations vulnérables.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================= FORMULAIRE DE DON ========================= -->
+        <section class="content-section container section-animate" id="don">
+            <div class="donation-form-container">
+                <h2>Effectuer un don</h2>
+                <p>Choisissez un montant rapide ou saisissez un montant personnalisé.</p>
+
+                <form id="donationForm" action="submit_donation.php" method="POST" novalidate>
+
+                    <fieldset class="form-group">
+                        <legend>Montant du don (USD)</legend>
+                        <div class="amount-options">
+                            <button type="button" class="amount-btn" data-amount="10" aria-pressed="false">10 $</button>
+                            <button type="button" class="amount-btn" data-amount="25" aria-pressed="false">25 $</button>
+                            <button type="button" class="amount-btn" data-amount="50" aria-pressed="false">50 $</button>
+                            <button type="button" class="amount-btn" data-amount="100" aria-pressed="false">100 $</button>
+                        </div>
+                        <label for="customAmount">Ou un autre montant ($)</label>
+                        <input type="number" id="customAmount" name="customAmount" min="1" step="1" placeholder="Ex : 75">
+                    </fieldset>
+
+                    <div class="form-group">
+                        <label for="fullName">Nom complet *</label>
+                        <input type="text" id="fullName" name="fullName" required autocomplete="name" maxlength="100">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Adresse e-mail *</label>
+                        <input type="email" id="email" name="email" required autocomplete="email" maxlength="120">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="paymentMethod">Méthode de paiement *</label>
+                        <select id="paymentMethod" name="paymentMethod" required>
+                            <option value="">Sélectionner une méthode</option>
+                            <option value="bank_transfer">Virement bancaire</option>
+                            <option value="mobile_money">Mobile Money (M-Pesa, Orange Money, Airtel Money, Afrimoney)</option>
+                            <option value="paypal">PayPal</option>
+                        </select>
+                    </div>
+
+                    <!-- Champ anti-spam caché -->
+                    <div style="display:none;" aria-hidden="true">
+                        <label for="website">Ne pas remplir ce champ</label>
+                        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <button type="submit" class="btn primary-btn">Donner maintenant</button>
+                    <p id="donationMessage" class="message" aria-live="polite"></p>
+                </form>
+
+                <p class="note">Merci pour votre soutien.</p>
+            </div>
+        </section>
+
+        <!-- ========================= APPEL À L'ACTION ========================= -->
+        <section class="cta-section">
+            <div class="container">
+                <h3>Vous souhaitez donner plus que de l'argent ?</h3>
+                <p>Votre temps et vos compétences sont tout aussi précieux pour nos équipes.</p>
+                <a href="benevolat.html" class="btn">Devenir bénévole</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ========================= PIED DE PAGE ========================= -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section about">
+                    <h3>À propos de DIEF</h3>
+                    <p>Développement Intégral de l'Enfant et de la Femme (DIEF-RDC) est une association dédiée à la promotion et à la protection des droits humains en RD Congo.</p>
+                </div>
+
+                <div class="footer-section links">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="apropos.html">À Propos</a></li>
+                        <li><a href="action.html">Nos Actions</a></li>
+                        <li><a href="don.html">Faire un Don</a></li>
+                        <li><a href="benevolat.html">Bénévolat</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="actualites.html">Actualités</a></li>
+                        <li><a href="mention.html">Mentions légales</a></li>
+                        <li><a href="politique.html">Politique de confidentialité</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section contact-info">
+                    <h3>Contactez-nous</h3>
+                    <p>Email : <a href="mailto:info@dief-rdc.org">info@dief-rdc.org</a></p>
+                    <p>Téléphone : <a href="tel:+243974655799">+243 974 655 799</a>, <a href="tel:+243820078900">820 078 900</a></p>
+                    <p>Adresse : Bukavu, Nguba, Nyalukemba, Av. de la Montagne, RDC</p>
+
+                    <div class="social-links">
+<a href="https://www.facebook.com/share/1CFbZVwZkz/?mibextid=wwXlfr" aria-label="Facebook DIEF" target="_blank" rel="noopener">
+        <img src="Images/facebook.svg" alt="" width="22" height="22">
+    </a>
+    <a href="https://www.instagram.com/diefrdc?igsh=dTE1ZXZ2aHI6dXp2&ut_source=ar" aria-label="Instagram DIEF" target="_blank" rel="noopener">
+        <img src="Images/Instagram.svg" alt="" width="22" height="22">
+    </a>
+    <a href="https://x.com/DiefRDC" aria-label="X DIEF" target="_blank" rel="noopener">
+        <img src="Images/icons8-x.svg" alt="" width="22" height="22">
+    </a>
+    <a href="https://www.linkedin.com/in/d%C3%A9veloppement-int%C3%A9grale-de-l%E2%80%99enfant-et-de-la-femme-dief-rdc-80a863451" aria-label="LinkedIn DIEF" target="_blank" rel="noopener">
+        <img src="Images/linkedin.svg" alt="" width="22" height="22">
+    </a>         </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 DIEF-RDC. Tous droits réservés. Développé par Jaka Dev.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox : une seule instance, utilisée par dief.js -->
+    <div id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Image agrandie">
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <script src="dief.js" defer></script>
+</body>
+</html>
